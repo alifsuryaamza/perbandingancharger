@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teori Fast Charging — Lengkap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>Teori Fast Charging</header>
+
+  <div class="container">
+    <button onclick="window.location.href='index.html'" style="
+      margin-bottom:15px;
+      background:var(--primary);
+      color:rgb(255, 255, 255);
+      border:none;
+      padding:12px 14px;
+      border-radius:var(--radius);
+      font-size:1rem;
+      cursor:pointer;">
+      ← Kembali ke Halaman Utama
+    </button>
+
+    <h2>Teori Lengkap Pengisian Daya</h2>
+
+    <h3 class="section-title">1. Rumus Dasar & Konversi</h3>
+    <p><b>P = V × I</b> (Watt = Volt × Ampere). Rumus ini digunakan untuk menentukan besar daya yang diterima perangkat.</p>
+    <p>Selain itu, kapasitas baterai HP biasanya ditulis dalam mAh. Untuk mengubahnya menjadi Wh digunakan rumus:</p>
+    <pre>Wh = (mAh × 3.85) ÷ 1000</pre>
+    <p>Angka 3.85 merupakan tegangan rata-rata sel baterai Li-ion.</p>
+
+    <h3 class="section-title">2. Tiga Fase Pengisian</h3>
+    <ul>
+      <li><b>0–50%</b> — Fast charging: arus besar diberikan sehingga pengisian berlangsung cepat.</li>
+      <li><b>50–80%</b> — Taper: arus diturunkan bertahap untuk menjaga suhu tetap aman.</li>
+      <li><b>80–100%</b> — Trickle: arus kecil digunakan agar baterai tidak mengalami overcharge.</li>
+    </ul>
+
+    <h3 class="section-title">3. Efisiensi Pengisian</h3>
+    <p>Efisiensi pengisian biasanya berada di kisaran <b>80–90%</b>. Sebagian energi hilang karena panas, resistansi kabel, dan proses konversi di dalam IC manajemen daya.</p>
+
+    <h3 class="section-title">4. Protokol Fast Charging</h3>
+    <p>Berbagai protokol pengisian cepat digunakan oleh produsen perangkat, seperti:</p>
+    <ul>
+      <li><b>USB Power Delivery (PD)</b> — standar universal.</li>
+      <li><b>Quick Charge (QC)</b> — milik Qualcomm.</li>
+      <li><b>SuperVOOC / VOOC</b> — digunakan pada banyak perangkat.</li>
+      <li><b>HyperCharge</b> — daya sangat tinggi pada beberapa HP.</li>
+      <li><b>SFC (Super Fast Charging)</b> — digunakan pada seri tertentu.</li>
+    </ul>
+
+    <h3 class="section-title">5. Model Simulasi Realistis</h3>
+    <p>Website ini menggunakan pendekatan simulasi yang lebih realistis, di antaranya:</p>
+    <ul>
+      <li>Perubahan daya saat pengisian mencapai 50% (tapering).</li>
+      <li>Penurunan arus saat mendekati 100%.</li>
+      <li>Perhitungan efisiensi energi.</li>
+      <li>Simulasi per menit untuk perhitungan waktu pengisian lebih akurat.</li>
+    </ul>
+
+  </div>
+</body>
+</html>
